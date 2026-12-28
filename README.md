@@ -36,3 +36,9 @@ cargo build --release
 | <img width="260" alt="Screenshot 2026-12-29 01-10-46" src="https://github.com/user-attachments/assets/8eadfc24-7029-4626-aea8-6c6952654c69" /> | <img width="260" alt="Screenshot 2026-12-29 01-10-16" src="https://github.com/user-attachments/assets/39d90f18-99fc-44b2-b6d2-df9c737a555e" /> |
 
 </details>
+
+## License & Credits
+
+- **License:** MIT License (see `LICENSE`).
+- **Author:** `afk-rayhaan` (Rayhaan Khan).
+- **AI Assistance:** Built with the help of Gemini.
