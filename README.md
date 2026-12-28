@@ -21,3 +21,14 @@ A customizable desktop calculator built in Rust (`eframe`/`egui`) with an embedd
 git clone [https://github.com/afk-rayhaan/rust_calc.git](https://github.com/afk-rayhaan/rust_calc.git)
 cd rust_calc
 cargo build --release
+## Screenshots
+
+- **Espresso (IBM Term):** *<img width="549" height="962" alt="Screenshot 2026-12-29 01-10-00" src="https://github.com/user-attachments/assets/ac5df34e-2988-4fc7-a491-764a9cb94710" />
+*
+- **Espresso (DotMatrix):** *<img width="549" height="962" alt="Screenshot 2026-12-29 01-11-08" src="https://github.com/user-attachments/assets/45824cbb-ad2f-4fcb-b67f-102eeea6926f" />
+*
+- **Matrix (IBM Term):** *<img width="549" height="962" alt="Screenshot 2026-12-29 01-11-02" src="https://github.com/user-attachments/assets/61234ee4-36f3-4e87-bc48-b12af3346a7f" />
+*
+- **Nord (DotMatrix):** *<img width="549" height="962" alt="Screenshot 2026-12-29 01-10-46" src="https://github.com/user-attachments/assets/8eadfc24-7029-4626-aea8-6c6952654c69" />*
+- **Cyber (Kounter):** *<img width="549" height="962" alt="Screenshot 2026-12-29 01-10-16" src="https://github.com/user-attachments/assets/39d90f18-99fc-44b2-b6d2-df9c737a555e" />
+*
