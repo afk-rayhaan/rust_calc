@@ -1,0 +1,10 @@
+[package]
+name = "rust_calc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts", "accesskit"] }
+
+[build-dependencies]
+winres = "0.1"
